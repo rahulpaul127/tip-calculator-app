@@ -25,8 +25,8 @@ This is a solution to the [Tip calculator app challenge on Frontend Mentor](http
 
 ### Links
 
-- Solution URL: [Frontend Mentor]()
-- Live Site URL: [GitHub Pages]()
+- Solution URL: [Frontend Mentor](https://www.frontendmentor.io/solutions/tip-calculator-app-zKN4RJu3bG)
+- Live Site URL: [GitHub Pages](https://rahulpaul127.github.io/tip-calculator-app/)
 
 ---
 
