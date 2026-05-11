@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- displays site properly based on user's device -->
+
+  <link rel="icon" type="image/png" sizes="32x32" href="./images/favicon-32x32.png">
+  
+  <title>Frontend Mentor | Tip calculator app</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Mono:wght@700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+
+  <header>
+    <img src="./images/logo.svg" alt="Splitter Logo" class="logo">
+  </header>
+
+  <main class="calculator-container">
+    
+    <!-- Left Section: Inputs -->
+    <section class="input-section">
+      <!-- Bill Input -->
+      <div class="input-group">
+        <label for="bill">Bill</label>
+        <div class="input-wrapper">
+          <img src="./images/icon-dollar.svg" alt="Dollar Icon" class="input-icon">
+          <input type="number" id="bill" class="number-input" placeholder="0" min="0" step="any">
+        </div>
+      </div>
+
+      <!-- Tip Selection -->
+      <div class="input-group">
+        <label>Select Tip %</label>
+        <div class="tip-grid">
+          <button class="tip-btn" data-tip="5">5%</button>
+          <button class="tip-btn" data-tip="10">10%</button>
+          <button class="tip-btn" data-tip="15">15%</button>
+          <button class="tip-btn" data-tip="25">25%</button>
+          <button class="tip-btn" data-tip="50">50%</button>
+          <input type="number" id="custom-tip" class="number-input custom-tip-input" placeholder="Custom" min="0">
+        </div>
+      </div>
+
+      <!-- Number of People Input -->
+      <div class="input-group people-group">
+        <div class="label-wrapper">
+          <label for="people">Number of People</label>
+          <span class="error-msg" id="people-error">Can't be zero</span>
+        </div>
+        <div class="input-wrapper">
+          <img src="./images/icon-person.svg" alt="Person Icon" class="input-icon">
+          <input type="number" id="people" class="number-input" placeholder="0" min="0" step="1">
+        </div>
+      </div>
+    </section>
+
+    <!-- Right Section: Results -->
+    <section class="result-section">
+      <div class="result-box">
+        <div class="result-row">
+          <div class="result-label">
+            <h2>Tip Amount</h2>
+            <p>/ person</p>
+          </div>
+          <div class="result-value" id="tip-amount">$0.00</div>
+        </div>
+
+        <div class="result-row">
+          <div class="result-label">
+            <h2>Total</h2>
+            <p>/ person</p>
+          </div>
+          <div class="result-value" id="total-amount">$0.00</div>
+        </div>
+      </div>
+
+      <button id="reset-btn" class="reset-btn" disabled>RESET</button>
+    </section>
+
+  </main>
+
+  <script src="./app.js"></script>
+</body>
+</html>
